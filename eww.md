@@ -7,7 +7,3 @@
 ![](Gallery/eww/eww6.png)
 
 ![](Gallery/eww/eww7.png)
-
-<p align="right">
-  <a href="wiki/Gallery">Next</a>
-</p>
