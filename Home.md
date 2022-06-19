@@ -30,4 +30,4 @@
 
 <!-- Demo -->
 
-[Next](eww.md)
+[Next](wiki/eww)
