@@ -30,6 +30,10 @@
 
 <!-- Demo -->
 
+<!-- 
+
 <p align="right">
   <a href="wiki/eww">Next</a>
 </p>
+
+-->
