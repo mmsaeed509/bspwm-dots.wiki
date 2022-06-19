@@ -1,6 +1,6 @@
 <h1 align="center"> :hot_pepper: Ozofiles 🔥 </h1>
 
-<img src="https://github.com/mmsaeed509/bspwm-dots/blob/df8e38f3611e9c3846114395c7dbb959a5c9acad/img/desktop.png" alt="rice" align="right" width="650px">
+<img src="Gallery/GIFs/DEMO_THEMES.gif" alt="rice" align="right" width="650px">
 
  - OS : [**`Archcraft`**](https://archcraft.io/) 
 
