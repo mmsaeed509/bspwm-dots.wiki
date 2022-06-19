@@ -17,3 +17,14 @@
  - Aapp Launcher : [**`rofi`**](https://github.com/davatorium/rofi)
 
  - Shell : [**`zsh`**](https://ohmyz.sh)
+
+<!-- Demo -->
+
+<details>
+   <summary><h2> Demo </h2></summary>
+
+
+
+</details>
+
+<!-- Demo -->
