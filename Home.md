@@ -33,5 +33,5 @@
 [Next](wiki/eww)
 
 <p align="right">
-  <a href="wiki/eww.md">Next</a>
+  <a href="wiki/eww">Next</a>
 </p>
