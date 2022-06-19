@@ -8,33 +8,65 @@
 
 ![](Gallery/GIFs/Blade.gif)
 
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/Blade/1.png) | ![](Gallery/img/Blade/2.png) | ![](Gallery/img/Blade/3.png) |
+
 <h1 align="center"> Bouquet 🍁 </h1> 
 
 ![](Gallery/GIFs/Bouquet.gif)
+
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/Bouquet/1.png) | ![](Gallery/img/Bouquet/2.png) | ![](Gallery/img/Bouquet/3.png) |
 
 <h1 align="center"> CyberPunk 🍁 </h1> 
 
 ![](Gallery/GIFs/CyberPunk.gif)
 
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/CyberPunk/1.png) | ![](Gallery/img/CyberPunk/2.png) | ![](Gallery/img/CyberPunk/3.png) |
+
 <h1 align="center"> Dracula 🍁 </h1> 
 
 ![](Gallery/GIFs/Dracula.gif)
+
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/Dracula/1.png) | ![](Gallery/img/Dracula/2.png) | ![](Gallery/img/Dracula/3.png) |
 
 <h1 align="center"> Groot 🍁 </h1> 
 
 ![](Gallery/GIFs/Groot.gif)
 
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/Groot/1.png) | ![](Gallery/img/Groot/2.png) | ![](Gallery/img/Groot/3.png) |
+
 <h1 align="center"> Gruvbox 🍁 </h1> 
 
 ![](Gallery/GIFs/Gruvbox.gif)
+
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/Gruvbox/1.png) | ![](Gallery/img/Gruvbox/2.png) | ![](Gallery/img/Gruvbox/3.png) |
 
 <h1 align="center"> Hack 🍁 </h1> 
 
 ![](Gallery/GIFs/Hack.gif)
 
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/Hack/1.png) | ![](Gallery/img/Hack/2.png) | ![](Gallery/img/Hack/3.png) |
+
 <h1 align="center"> Black And Red 🍁 </h1> 
 
 ![](Gallery/GIFs/RedAndBlack.gif)
+
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/RedAndBlack/1.png) | ![](Gallery/img/RedAndBlack/2.png) | ![](Gallery/img/RedAndBlack/3.png) |
 
 <h1 align="center"> Rick 🍁 </h1> 
 
