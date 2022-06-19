@@ -31,3 +31,7 @@
 <!-- Demo -->
 
 [Next](wiki/eww)
+
+<p align="right">
+  <a href="wiki/eww.md">Next</a>
+</p>
