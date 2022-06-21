@@ -116,6 +116,10 @@
 
 ![](Gallery/GIFs/JapaneseCity.gif)
 
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/JapaneseCity/1.png) | ![](Gallery/img/JapaneseCity/2.png) | ![](Gallery/img/JapaneseCity/3.png) |
+
 <h1 align="center"> i3WM 🍁 </h1>
 
 ![](Gallery/GIFs/i3WM.gif)
