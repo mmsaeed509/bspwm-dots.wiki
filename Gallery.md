@@ -96,6 +96,10 @@
 
 ![](Gallery/GIFs/Neon.gif)
 
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/neon/1.png) | ![](Gallery/img/neon/2.png) | ![](Gallery/img/neon/3.png) |
+
 <h1 align="center"> Tigger In Atlantis 🍁 </h1>
 
 ![](Gallery/GIFs/TiggerInAtlantis.gif)
@@ -103,6 +107,10 @@
 <h1 align="center"> AXYL Style 🍁 </h1>
 
 ![](Gallery/GIFs/AXYL.gif)
+
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/AXYL/1.png) | ![](Gallery/img/AXYL/2.png) | ![](Gallery/img/AXYL/3.png) |
 
 <h1 align="center"> Amarena 🍁 </h1>
 
