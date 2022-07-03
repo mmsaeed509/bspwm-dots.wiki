@@ -28,13 +28,13 @@
 |----|----|----|
 | ![](Gallery/img/CyberPunk/1.png) | ![](Gallery/img/CyberPunk/2.png) | ![](Gallery/img/CyberPunk/3.png) |
 
-<h1 align="center"> Dracula 🍁 </h1> 
+<h1 align="center"> Emilia 🍁 </h1> 
 
-![](Gallery/GIFs/Dracula.gif)
+![](Gallery/GIFs/Emilia.gif)
 
 | 🍁 | 🍁 | 🍁 |
 |----|----|----|
-| ![](Gallery/img/Dracula/1.png) | ![](Gallery/img/Dracula/2.png) | ![](Gallery/img/Dracula/3.png) |
+| ![](Gallery/img/Emilia/1.png) | ![](Gallery/img/Emilia/2.png) | ![](Gallery/img/Emilia/3.png) |
 
 <h1 align="center"> Groot 🍁 </h1> 
 
@@ -115,6 +115,10 @@
 <h1 align="center"> Amarena 🍁 </h1>
 
 ![](Gallery/GIFs/Amarena.gif)
+
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/Amarena/1.png) | ![](Gallery/img/Amarena/2.png) | ![](Gallery/img/Amarena/3.png) |
 
 <h1 align="center"> Everblush 🍁 </h1>
 
