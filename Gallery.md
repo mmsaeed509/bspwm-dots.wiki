@@ -1,6 +1,6 @@
 <h1 align="center"> Gallery 🍁 </h1> 
 
-![](Gallery/themes.gif)
+![](Gallery/GIFs/DEMO_THEMES.gif)
 
 
 
