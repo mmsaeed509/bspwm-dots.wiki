@@ -1,8 +1,15 @@
 <h1 align="center"> 🍁 FAVORITE THEMES 🍁 </h1> 
 
 
+<h1 align="center"> 1 : Tokyo City 🍁 </h1> 
 
-<h1 align="center"> 1 : VALORANT 🍁 </h1> 
+![](Gallery/GIFs/TokyoCity.gif)
+
+| 🍁 | 🍁 | 🍁 |
+|----|----|----|
+| ![](Gallery/img/TokyoCity/1.png) | ![](Gallery/img/TokyoCity/2.png) | ![](Gallery/img/TokyoCity/3.png) |
+
+<h1 align="center"> 2 : VALORANT 🍁 </h1> 
 
 ![](Gallery/GIFs/VALORANT.gif)
 
@@ -12,7 +19,7 @@
 
 
 
-<h1 align="center"> 2 : Japanese City 🍁 </h1> 
+<h1 align="center"> 3 : Japanese City 🍁 </h1> 
 
 ![](Gallery/GIFs/JapaneseCity.gif)
 
@@ -22,7 +29,7 @@
 
 
 
-<h1 align="center"> 3 : Chad WM 🍁 </h1> 
+<h1 align="center"> 4 : Chad WM 🍁 </h1> 
 
 ![](Gallery/GIFs/ChadWM.gif)
 
@@ -32,7 +39,7 @@
 
 
 
-<h1 align="center"> 4 : JS coffee 🍁 </h1> 
+<h1 align="center"> 5 : JS coffee 🍁 </h1> 
 
 ![](Gallery/GIFs/JScoffee.gif)
 
